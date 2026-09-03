@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SACIPS - Agendar Cita</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="navbar">
+    <div class="logo">SACIPS</div>
+    <nav>
+      <a href="agendar.html" class="activo">Agendar Cita</a>
+      <a href="mis-citas.html">Mis Citas</a>
+    </nav>
+  </div>
+
+  <main class="pagina-interna">
+    <div class="panel">
+      <h1>Agendar Cita</h1>
+      <form data-validar data-accion="agendar">
+        <div class="campo">
+          <select id="especialidad" name="especialidad" required>
+            <option value="">Selecciona una especialidad</option>
+            <option value="Cardiología">Cardiología</option>
+            <option value="Odontología">Odontología</option>
+            <option value="Medicina General">Medicina General</option>
+            <option value="Pediatría">Pediatría</option>
+          </select>
+        </div>
+        <div class="campo">
+          <select id="medico" name="medico" required>
+            <option value="">Selecciona un médico</option>
+            <option value="Dr. Pérez">Dr. Pérez</option>
+            <option value="Dr. Moncada">Dr. Moncada</option>
+            <option value="Dr. Bolaños">Dr. Bolaños</option>
+          </select>
+        </div>
+        <div class="campo">
+          <input type="date" id="fecha" name="fecha" required>
+        </div>
+        <div class="campo">
+          <input type="time" id="hora" name="hora" required>
+        </div>
+        <button type="submit" class="boton">Confirmar Cita</button>
+      </form>
+    </div>
+  </main>
+
+  <footer class="pie-pagina">SACIPS &mdash; Sistema de Asignación de Citas en una IPS</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SACIPS - Iniciar Sesión</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <div class="contenedor-centrado">
+    <div class="tarjeta">
+      <h1>Iniciar Sesión</h1>
+      <form data-validar data-accion="login">
+        <div class="campo">
+          <input type="email" id="correo" name="correo" placeholder="Correo electrónico" required>
+        </div>
+        <div class="campo">
+          <input type="password" id="contrasena" name="contrasena" placeholder="Contraseña" required>
+        </div>
+        <a href="recuperar.html" class="enlace-secundario">¿Olvidaste tu contraseña?</a>
+        <button type="submit" class="boton">Ingresar</button>
+      </form>
+      <p class="pie-tarjeta">¿No tienes cuenta? <a href="registro.html">Regístrate</a></p>
+    </div>
+  </div>
+
+  <footer class="pie-pagina">SACIPS &mdash; Sistema de Asignación de Citas en una IPS</footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
